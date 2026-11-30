@@ -11,7 +11,7 @@
 <text x="24" y="55" class="muted">Public activity · commits in 2026</text>
 <circle cx="28" cy="87" r="3" fill="#c6f36b"/>
 <text x="40" y="91" class="label">Commits this year</text>
-<text x="173" y="91" class="value" text-anchor="end">148</text>
+<text x="173" y="91" class="value" text-anchor="end">177</text>
 <circle cx="245" cy="87" r="3" fill="#c6f36b"/>
 <text x="257" y="91" class="label">Total PRs</text>
 <text x="390" y="91" class="value" text-anchor="end">1</text>
@@ -26,6 +26,6 @@
 <text x="173" y="171" class="value" text-anchor="end">1</text>
 <circle cx="438" cy="106" r="37" fill="#111614" stroke="#30363d" stroke-width="2"/>
 <circle cx="438" cy="106" r="32" fill="none" stroke="#c6f36b" stroke-width="2"/>
-<text x="438" y="106" text-anchor="middle" dominant-baseline="central" fill="#c6f36b" font-size="24" font-weight="700">C</text>
+<text x="438" y="106" text-anchor="middle" dominant-baseline="central" fill="#c6f36b" font-size="24" font-weight="700">C+</text>
 <text x="438" y="158" text-anchor="middle" class="label">RANK</text>
 </svg>
